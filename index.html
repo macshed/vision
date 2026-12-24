@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The vision — MacShed</title>
+  <meta name="description" content="The whole MacShed plan on one page: every app shipped today, the eleven coming next, and every repository and website behind them.">
+  <meta property="og:title" content="The vision — MacShed">
+  <meta property="og:description" content="Every app we ship, every app we plan to build, and the repo behind each.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macshed.github.io/vision/">
+  <meta property="og:image" content="https://macshed.github.io/vision/assets/logo-180.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://macshed.github.io/vision/">
+  <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="MacShed vision — home">
+        <img src="assets/logo.svg" alt="" width="28" height="28">
+        <span>MacShed</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#now">In the shed now</a>
+        <a href="#next">Coming soon</a>
+        <a href="#repos">Every repo</a>
+        <a href="#rules">How ideas get in</a>
+      </nav>
+      <a class="btn btn-small btn-ghost" href="https://github.com/macshed" target="_blank" rel="noopener">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────────────────── Hero ───────────────────────── -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">The vision</p>
+        <h1>Everything in the shed,<br><span class="grad">and everything next.</span></h1>
+        <p class="lede">The whole MacShed plan on one page: the apps you can use today, the eleven on the workbench, and every repository and website behind them.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#now">In the shed now</a>
+          <a class="btn btn-ghost" href="#next">Coming soon</a>
+          <a class="btn btn-ghost" href="https://macshed.github.io/" target="_blank" rel="noopener">The main site <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="stats">
+          <div><dt>Live apps</dt><dd>9</dd></div>
+          <div><dt>Coming soon</dt><dd>11</dd></div>
+          <div><dt>Trackers</dt><dd>0</dd></div>
+          <div><dt>License</dt><dd>MIT · GPL-3.0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── In the shed now ───────────────────────── -->
+    <section class="section" id="now">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">In the shed now</p>
+          <h2>Shipped, usable, yours to read.</h2>
+          <p class="section-sub">Every one has a repo and something to try. Top Frame lives in its own org; the rest live under macshed.</p>
+        </div>
+
+        <div class="app-grid">
+<article class="app-card" id="app-top-frame">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/top-frame.png" alt="" width="64" height="64">
+              <div>
+                <h3>Top Frame</h3>
+                <p class="app-tag">The menu bar, under control.</p>
+              </div>
+            </div>
+            <p class="app-desc">Hide menu bar icons, watch CPU, GPU, RAM, disk, network and battery in the menu bar, ping your hosts — in about 20 MB of RAM.</p>
+            <ul class="chips"><li>Rust + Tauri</li><li>GPL-3.0</li><li>macOS 12+</li><li>Universal</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/top-frame/top-frame" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://top-frame.github.io/top-frame/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-banish">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/banish.png" alt="" width="64" height="64">
+              <div>
+                <h3>Banish</h3>
+                <p class="app-tag">Uninstall apps without the leftovers.</p>
+              </div>
+            </div>
+            <p class="app-desc">Shows you everything an app leaves behind, moves it to the Trash, and lets you put it back. Trust is the feature.</p>
+            <ul class="chips"><li>SwiftUI</li><li>MIT</li><li>macOS 14+</li><li>Pre-alpha</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/banish" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-unstick">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/unstick.png" alt="" width="64" height="64">
+              <div>
+                <h3>Unstick</h3>
+                <p class="app-tag">See what's holding the disk.</p>
+              </div>
+            </div>
+            <p class="app-desc">Sees what's holding an external disk, quits those apps cleanly and ejects — never a force-quit, never Terminal.</p>
+            <ul class="chips"><li>SwiftUI</li><li>MIT</li><li>macOS 14+</li><li>Beta</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/unstick" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/macshed/unstick/releases/latest" target="_blank" rel="noopener">Beta release <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-autoframe">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/autoframe.svg" alt="" width="64" height="64">
+              <div>
+                <h3>AutoFrame</h3>
+                <p class="app-tag">Record once. It comes out looking edited.</p>
+              </div>
+            </div>
+            <p class="app-desc">Screen recorder with automatic auto-zoom — captures raw footage plus cursor telemetry, renders 16:9, 4:5, 9:16 or 1:1.</p>
+            <ul class="chips"><li>Swift + Python</li><li>MIT</li><li>macOS 13+</li><li>Alpha</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/autoframe" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/autoframe/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-passdrill">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/passdrill.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Passdrill</h3>
+                <p class="app-tag">Remember your passwords. Don't store them.</p>
+              </div>
+            </div>
+            <p class="app-desc">A native password trainer: generate or type a password, drill it from memory, then let it disappear. Offline and sandboxed.</p>
+            <ul class="chips"><li>Swift · AppKit</li><li>Offline</li><li>macOS 12+</li><li>v1.1.2</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/passdrill" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/passdrill/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-clearmic">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/clearmic.png" alt="" width="64" height="64">
+              <div>
+                <h3>ClearMic</h3>
+                <p class="app-tag">Studio-clean mic on any call.</p>
+              </div>
+            </div>
+            <p class="app-desc">Removes keyboard clicks, fan and room noise in real time — with its own MIT virtual-mic driver. Fully local, no recordings.</p>
+            <ul class="chips"><li>C + Swift</li><li>Real-time DSP</li><li>Beta</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/ClearMic" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/ClearMic/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-focuslock">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/focuslock.png" alt="" width="64" height="64">
+              <div>
+                <h3>FocusLock AI</h3>
+                <p class="app-tag">A quiet place to study, with a tutor on call.</p>
+              </div>
+            </div>
+            <p class="app-desc">Fullscreen study workspace, an on-device library, Canvas deadlines and a multi-turn AI tutor that works with your own key or Ollama.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-first</li><li>BYO AI key</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/FocusLockAI" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/FocusLockAI/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-keyflux">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/keyflux.png" alt="" width="64" height="64">
+              <div>
+                <h3>Keyflux</h3>
+                <p class="app-tag">Get past 100 WPM.</p>
+              </div>
+            </div>
+            <p class="app-desc">AI-coached typing trainer with keystroke heatmaps, bigram latency, a ghost pacer and targeted drills. One HTML file, no build step.</p>
+            <ul class="chips"><li>Single HTML file</li><li>MIT</li><li>Offline</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/Keyflux" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/Keyflux/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/Keyflux/app.html" target="_blank" rel="noopener">Launch <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card" id="app-leakcheck">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/leakcheck.svg" alt="" width="64" height="64">
+              <div>
+                <h3>leakcheck</h3>
+                <p class="app-tag">Find the keys before you push.</p>
+              </div>
+            </div>
+            <p class="app-desc">Scans your working tree, staged changes, git history and GitHub repos for leaked API keys — masked, with a revoke link, a pre-commit hook, an Action and an MCP server.</p>
+            <ul class="chips"><li>Go 1.22+</li><li>MIT</li><li>CLI</li><li>Zero dependencies</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/leakcheck" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/#leakcheck" target="_blank" rel="noopener">Sample output <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+<article class="app-card is-closed" id="app-zelquen">
+            <p class="closed-flag">Closed for now</p>
+            <div class="app-head">
+              <span class="app-icon-wrap"><img class="app-icon" src="assets/icons/zelquen.png" alt="" width="64" height="64"></span>
+              <div>
+                <h3>Zelquen</h3>
+                <p class="app-tag">Hold a key. Speak. Let go.</p>
+              </div>
+            </div>
+            <p class="app-desc">Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.</p>
+            <p class="app-desc app-desc-closed">Zelquen is closed for now and isn't being developed. The old repo and site are still up to read.</p>
+            <ul class="chips"><li>macOS</li><li>On-device</li><li>Dictation</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/macshed/zelquen" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://macshed.github.io/zelquen/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="more-list soon-more">
+          <li>
+            <div>
+              <h3><a href="https://github.com/top-frame/topframe-detect" target="_blank" rel="noopener">topframe-detect <span aria-hidden="true">↗</span></a> <span class="meta">v0.3.1</span></h3>
+              <p>Private, on-device AI text and image detection for macOS.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3><a href="https://github.com/macshed/devreport" target="_blank" rel="noopener">devreport <span aria-hidden="true">↗</span></a></h3>
+              <p>What did I do today? A local daily report over your sessions and GitHub activity.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3><a href="https://github.com/macshed/ai-humanizer" target="_blank" rel="noopener">ai-humanizer <span aria-hidden="true">↗</span></a></h3>
+              <p>Local, auditable text humanizer with a clean web UI.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3><a href="https://github.com/macshed/skills" target="_blank" rel="noopener">skills <span aria-hidden="true">↗</span></a></h3>
+              <p>Skills for agents that build native macOS apps — from <code>swift build</code> to a signed, notarized <code>.app</code>.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Coming soon ───────────────────────── -->
+    <section class="section" id="next">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">On the workbench</p>
+          <h2>Coming soon — the vision.</h2>
+          <p class="section-sub">Eleven green-lit ideas. No repos until there is something to try: when one ships it gets a GitHub repo and a website like the rest. Each was checked against GitHub first — if a big project already does the job well, it wouldn't be on this list.</p>
+        </div>
+
+        <div class="app-grid">
+<article class="app-card is-soon" id="app-snooze">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/snooze.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Snooze</h3>
+                <p class="app-tag">What's keeping your Mac awake?</p>
+              </div>
+            </div>
+            <p class="app-desc">Your Mac keeps a list of everything holding it awake, and a reason for every time it woke in the night. Snooze puts both in one window in plain English — which app asked, what it asked for, how long it has been holding on. No admin password, no <code>pmset</code> in Terminal.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-oversight">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/oversight.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Oversight</h3>
+                <p class="app-tag">What can each app see?</p>
+              </div>
+            </div>
+            <p class="app-desc">macOS records a permission for every app: camera, microphone, screen recording, accessibility, full disk access, location, contacts. Oversight gathers them into one list, shows what each app was granted, and lets you take it back without hunting through System Settings.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-snapshot">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/snapshot.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Snapshot</h3>
+                <p class="app-tag">Where did my disk space go?</p>
+              </div>
+            </div>
+            <p class="app-desc">Time Machine quietly keeps local APFS snapshots of your Mac, and they can hold tens of gigabytes while showing up as nothing in Finder. Snapshot shows what each one is holding and what deleting it really frees, then clears the ones you don't need — with a plain warning first.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-guestbook">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/guestbook.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Guestbook</h3>
+                <p class="app-tag">What's been plugged into your Mac, and when.</p>
+              </div>
+            </div>
+            <p class="app-desc">macOS already notes every USB device and Bluetooth gadget that has ever connected. Guestbook reads that record and tells the story: what was plugged in, what it was, and when it came and went. For the times you wonder what that drive was — or who used your Mac while you were out.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-lantern">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/lantern.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Lantern</h3>
+                <p class="app-tag">What your Mac is telling everyone on the Wi-Fi.</p>
+              </div>
+            </div>
+            <p class="app-desc">On Wi-Fi your Mac announces itself — file sharing, screen sharing, AirPlay, printers — and goes looking for other devices. Lantern shows exactly what it advertises, to whom, and who else is on the same network. The quick way to notice what shouldn't be exposed on café or hotel Wi-Fi.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-roam">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/roam.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Roam</h3>
+                <p class="app-tag">The Wi-Fi networks your Mac still remembers.</p>
+              </div>
+            </div>
+            <p class="app-desc">Every café, hotel and airport network your Mac ever joined is saved, password and all. Roam lists them — name, when last seen, where the password lives — and forgets the ones you'll never join again.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-drydock">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/drydock.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Drydock</h3>
+                <p class="app-tag">Sign, notarize, staple, DMG — one window.</p>
+              </div>
+            </div>
+            <p class="app-desc">Shipping a Mac app means signing it, notarizing it with Apple, stapling the ticket and wrapping it in a DMG — a dozen commands and four places to look when one fails. Drydock walks a built app through every step in one window and shows the state of each attempt, with errors in plain words.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Developer tool</li><li>Local-only</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-origins">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/origins.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Origins</h3>
+                <p class="app-tag">Where did this file really come from?</p>
+              </div>
+            </div>
+            <p class="app-desc">Every file you download carries a note macOS wrote: the URL it came from, the app that saved it, and when. Origins shows it — even after the file is renamed or moved — and can clear the quarantine flag so Gatekeeper stops asking about a file you trust.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-linkrot">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/linkrot.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Linkrot</h3>
+                <p class="app-tag">Find the links that point at nothing.</p>
+              </div>
+            </div>
+            <p class="app-desc">Aliases and symbolic links outlive the files they point at. Linkrot scans the folders you choose, shows each dead link with where it used to point, and lets you fix it or remove it, so the folder you've kept for years stops hiding dead ends.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-lapse">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/lapse.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Lapse</h3>
+                <p class="app-tag">Never get caught by an expired certificate.</p>
+              </div>
+            </div>
+            <p class="app-desc">A signing certificate, provisioning profile or notarization credential can run out mid-release and take the build with it. Lapse lists the ones your projects depend on, counts down to each expiry, and warns you before one runs out.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Developer tool</li><li>Local-only</li></ul>
+          </article>
+<article class="app-card is-soon" id="app-lately">
+            <p class="soon-flag">Coming soon</p>
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/lately.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Lately</h3>
+                <p class="app-tag">Read the Mac's own log like a story.</p>
+              </div>
+            </div>
+            <p class="app-desc">macOS writes down nearly everything it does, into a unified log that is dense and hard to read. Lately searches it in plain words — what happened at 2:14 a.m., why the Wi-Fi dropped, what crashed — and saves the last crash or wake sequence as a file you can keep or send.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-only</li><li>No accounts</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Every repo ───────────────────────── -->
+    <section class="section" id="repos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Every repo</p>
+          <h2>All of it, on GitHub.</h2>
+          <p class="section-sub">Every repository in the MacShed org, plus the two in Top Frame's, with the website for each. Nothing is hidden behind a sign-up.</p>
+        </div>
+
+        <div class="repo-table-wrap">
+          <table class="repo-table">
+            <thead>
+              <tr><th>Repo</th><th>Status</th><th>What it is</th><th>Website</th></tr>
+            </thead>
+            <tbody>
+<tr><td><a href="https://github.com/top-frame/top-frame" target="_blank" rel="noopener">top-frame/top-frame</a></td><td>Live</td><td>The menu bar monitor &amp; manager — sister org</td><td><a href="https://top-frame.github.io/top-frame/" target="_blank" rel="noopener">top-frame.github.io/top-frame/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/banish" target="_blank" rel="noopener">macshed/banish</a></td><td>Live</td><td>Uninstaller that shows the leftovers and removes them</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/macshed/autoframe" target="_blank" rel="noopener">macshed/autoframe</a></td><td>Live</td><td>Screen recorder with automatic auto-zoom</td><td><a href="https://macshed.github.io/autoframe/" target="_blank" rel="noopener">macshed.github.io/autoframe/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/passdrill" target="_blank" rel="noopener">macshed/passdrill</a></td><td>Live</td><td>Password trainer — remember it, don't store it</td><td><a href="https://macshed.github.io/passdrill/" target="_blank" rel="noopener">macshed.github.io/passdrill/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/ClearMic" target="_blank" rel="noopener">macshed/ClearMic</a></td><td>Live</td><td>Real-time microphone enhancer</td><td><a href="https://macshed.github.io/ClearMic/" target="_blank" rel="noopener">macshed.github.io/ClearMic/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/FocusLockAI" target="_blank" rel="noopener">macshed/FocusLockAI</a></td><td>Live</td><td>Fullscreen study workspace with an AI tutor</td><td><a href="https://macshed.github.io/FocusLockAI/" target="_blank" rel="noopener">macshed.github.io/FocusLockAI/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/Keyflux" target="_blank" rel="noopener">macshed/Keyflux</a></td><td>Live</td><td>AI-coached typing trainer past 100 WPM</td><td><a href="https://macshed.github.io/Keyflux/" target="_blank" rel="noopener">macshed.github.io/Keyflux/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/leakcheck" target="_blank" rel="noopener">macshed/leakcheck</a></td><td>Live</td><td>Finds leaked API keys before you push, and checks whether a repo is ready to go public</td><td><a href="https://macshed.github.io/#leakcheck" target="_blank" rel="noopener">macshed.github.io/#leakcheck <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/unstick" target="_blank" rel="noopener">macshed/unstick</a></td><td>Beta</td><td>Quits what's holding an external disk, then ejects it</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/macshed/zelquen" target="_blank" rel="noopener">macshed/zelquen</a></td><td>Closed</td><td>Private hold-to-talk dictation — closed for now</td><td><a href="https://macshed.github.io/zelquen/" target="_blank" rel="noopener">macshed.github.io/zelquen/ <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/skills" target="_blank" rel="noopener">macshed/skills</a></td><td>Tool</td><td>Agent skill for building native macOS apps</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/macshed/devreport" target="_blank" rel="noopener">macshed/devreport</a></td><td>Tool</td><td>Local daily report over your sessions and GitHub activity</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/macshed/ai-humanizer" target="_blank" rel="noopener">macshed/ai-humanizer</a></td><td>Tool</td><td>Local, auditable text humanizer with a web UI</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/top-frame/topframe-detect" target="_blank" rel="noopener">top-frame/topframe-detect</a></td><td>Tool</td><td>Private, on-device AI text and image detection</td><td><span class="dash">—</span></td></tr>
+<tr><td><a href="https://github.com/macshed/.github" target="_blank" rel="noopener">macshed/.github</a></td><td>Org</td><td>Org profile README</td><td><a href="https://github.com/macshed" target="_blank" rel="noopener">github.com/macshed <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/macshed.github.io" target="_blank" rel="noopener">macshed/macshed.github.io</a></td><td>Org</td><td>The MacShed website</td><td><a href="https://macshed.github.io/" target="_blank" rel="noopener">macshed.github.io <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td><a href="https://github.com/macshed/vision" target="_blank" rel="noopener">macshed/vision</a></td><td>Org</td><td>This page — the vision for every app</td><td><a href="https://macshed.github.io/vision/" target="_blank" rel="noopener">macshed.github.io/vision/ <span aria-hidden="true">↗</span></a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── How ideas get in ───────────────────────── -->
+    <section class="section" id="rules">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How an idea gets in</p>
+          <h2>Niche, native, small.</h2>
+          <p class="section-sub">The same three questions for every app on this page.</p>
+        </div>
+        <div class="principle-grid">
+          <article class="principle">
+            <h3>Checked against GitHub first</h3>
+            <p>Every idea is searched before it is green-lit. If a big project already does the job well, we don't build another one.</p>
+          </article>
+          <article class="principle">
+            <h3>A Mac job, done natively</h3>
+            <p>Something macOS makes possible — sleep assertions, local snapshots, quarantine flags — in Swift and SwiftUI. Not a web page in a trench coat.</p>
+          </article>
+          <article class="principle">
+            <h3>One job, no account</h3>
+            <p>Local-first, MIT or GPL-3.0, no telemetry, nothing to subscribe to. If it ships, the source is in the shed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <div>
+          <p class="footer-name">MacShed</p>
+          <p class="footer-tag">Open-source Mac apps. Native Swift and Rust. Local-first.</p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://macshed.github.io/" target="_blank" rel="noopener">MacShed website <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/macshed" target="_blank" rel="noopener">GitHub org <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Sollama123" target="_blank" rel="noopener">Sollama123 <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/macshed/skills" target="_blank" rel="noopener">Skills <span aria-hidden="true">↗</span></a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+    <div class="container footer-fine">
+      <p>© 2026 MacShed · MIT / GPL-3.0 · No cookies, no analytics, no tracking on this page either.</p>
+    </div>
+  </footer>
+</body>
+</html>
